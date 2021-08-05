@@ -1,0 +1,1 @@
+Les lagopèdes sont des oiseaux qui ont la propriété *exceptionnelle* d'avoir un drôle de nom (et d'avoir des drôles de pattes). Il est donc évident qu'il est crucial qu'il ait sa propre page.
