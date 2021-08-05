@@ -1,0 +1,3 @@
+# Manuel À L'Intention Des Développeurs Du Pistachotron
+Ce "wiki" est dédié à l'information nécessaire aux développeurs du jeu pour créer par exemple des nouveau blocs, traductions ou autre.
++Je m'attend à ce que chaque personne qui ajoute des fonctionnalitées aux jeu les détaille ici. +
